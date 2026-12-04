@@ -41,3 +41,9 @@ example
 # generated native folders
 /ios
 /android
+
+# local editor and assistant config
+.agent/
+.claude/
+.vscode/
+AGENTS.md

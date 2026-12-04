@@ -1,0 +1,38 @@
+# Dependencies (EAS installs on cloud from package-lock.json)
+node_modules/
+
+# Local tooling, IDE, and agent folders
+.agent/
+.claude/
+.vscode/
+.git/
+.expo/
+.kotlin/
+
+# Build & dist artifacts
+dist/
+web-build/
+/ios
+/android
+*.tsbuildinfo
+
+# Docs & test suites not needed in release APK
+src/__tests__/
+AGENTS.md
+README.md
+LICENSE
+
+# Logs & local credentials
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+.metro-health-check*
+.DS_Store
+.env*.local
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.pem
